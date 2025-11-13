@@ -12,9 +12,135 @@
     "made_with": "Made with <author></author>."
   },
   "Index": {
-    "meta_title": "Next.js Boilerplate Presentation",
-    "meta_description": "Next js Boilerplate is the perfect starter code for your project. Build your React application with the Next.js framework.",
-    "sponsors_title": "Sponsors"
+    "meta_title": "NovaList — Modern Classified Ads Platform",
+    "meta_description": "Discover local deals, verified sellers, and smart tools for buying and selling in minutes with NovaList.",
+    "hero": {
+      "eyebrow": "Local marketplace, reinvented",
+      "title": "Find the perfect deal or sell in minutes",
+      "subtitle": "NovaList combines verified community members, smart discovery, and built-in safety so you can trade what matters most with confidence.",
+      "primary_cta": "Post an ad",
+      "secondary_cta": "Browse listings",
+      "search_placeholder": "Search for bikes, apartments, services…",
+      "search_button": "Search",
+      "trending_label": "Trending right now",
+      "trending": {
+        "electricBikes": "Electric bikes",
+        "studioRentals": "Studio rentals",
+        "homeCleaners": "Home cleaners"
+      }
+    },
+    "stats": {
+      "listings": {
+        "value": "48K+",
+        "label": "Active listings"
+      },
+      "response": {
+        "value": "2h",
+        "label": "Average response time"
+      },
+      "verified": {
+        "value": "12K+",
+        "label": "Verified sellers"
+      }
+    },
+    "categories": {
+      "title": "Browse by category",
+      "subtitle": "Curated sections to help you get to the right deals faster.",
+      "cta": "See listings",
+      "items": {
+        "mobility": {
+          "title": "Mobility",
+          "description": "Cars, motorcycles, electric rides, and gear."
+        },
+        "home": {
+          "title": "Home & Living",
+          "description": "Furniture, décor, smart appliances, and more."
+        },
+        "services": {
+          "title": "Services",
+          "description": "Skilled professionals for every task."
+        },
+        "tech": {
+          "title": "Tech & Gadgets",
+          "description": "Phones, laptops, audio, and accessories."
+        }
+      }
+    },
+    "featured": {
+      "title": "Featured listings",
+      "subtitle": "Hand-picked by our team and refreshed hourly.",
+      "view_all": "View all listings",
+      "items": {
+        "loft": {
+          "title": "Sunny loft in downtown arts district",
+          "price": "$1,980/mo",
+          "location": "Denver, CO",
+          "tag": "Housing",
+          "badge": "Verified owner"
+        },
+        "cargoBike": {
+          "title": "Urban Arrow electric cargo bike",
+          "price": "$3,400",
+          "location": "Portland, OR",
+          "tag": "Mobility",
+          "badge": "Price drop"
+        },
+        "designKit": {
+          "title": "MacBook Pro + Studio Display bundle",
+          "price": "$3,850",
+          "location": "Remote seller",
+          "tag": "Tech",
+          "badge": "Top rated seller"
+        }
+      }
+    },
+    "how_it_works": {
+      "title": "How NovaList works",
+      "subtitle": "From idea to inbox in just a few steps.",
+      "steps": {
+        "create": {
+          "title": "Create your listing",
+          "description": "Snap a few photos, add details, and set your price in less than two minutes."
+        },
+        "connect": {
+          "title": "Connect with buyers safely",
+          "description": "Chat with verified members using secure messaging and scheduled viewings."
+        },
+        "close": {
+          "title": "Close the deal with confidence",
+          "description": "Use in-app payments or meet in trusted pickup spots recommended by the community."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Loved by local communities",
+      "items": {
+        "camila": {
+          "quote": "NovaList helped our studio furnish an entire set in a weekend. The verified badges saved us hours vetting sellers.",
+          "name": "Camila Rodriguez",
+          "role": "Producer, Blue Door Films"
+        },
+        "mason": {
+          "quote": "I posted my bike at lunch and had three serious buyers by dinner. Messaging felt secure the whole time.",
+          "name": "Mason Lee",
+          "role": "Cycling enthusiast"
+        }
+      }
+    },
+    "safety": {
+      "title": "Trade smart, stay safe",
+      "tips": {
+        "verified": "Look for the green verified badge before you meet or pay.",
+        "payments": "Use NovaList escrow for high-value items to protect both parties.",
+        "meetups": "Choose public meetup spots suggested inside the app and share your plans."
+      }
+    },
+    "cta": {
+      "title": "Ready to list your next great find?",
+      "subtitle": "Join thousands of neighbors turning unused items into new opportunities.",
+      "primary": "Create a free account",
+      "secondary": "Explore the marketplace"
+    }
   },
   "Counter": {
     "meta_title": "Counter",
