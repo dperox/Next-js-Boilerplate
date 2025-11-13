@@ -12,9 +12,135 @@
     "made_with": "Fait avec <author></author>."
   },
   "Index": {
-    "meta_title": "Présentation de Next.js Boilerplate",
-    "meta_description": "Next js Boilerplate est le code de démarrage parfait pour votre projet. Construisez votre application React avec le framework Next.js.",
-    "sponsors_title": "Partenaires"
+    "meta_title": "NovaList — Plateforme d'annonces modernes",
+    "meta_description": "Découvrez des offres locales, des vendeurs vérifiés et des outils intelligents pour acheter et vendre en quelques minutes avec NovaList.",
+    "hero": {
+      "eyebrow": "Place de marché locale réinventée",
+      "title": "Trouvez la bonne affaire ou vendez en quelques minutes",
+      "subtitle": "NovaList réunit des membres vérifiés, une recherche intelligente et des protections intégrées pour échanger l'essentiel en toute confiance.",
+      "primary_cta": "Publier une annonce",
+      "secondary_cta": "Parcourir les annonces",
+      "search_placeholder": "Recherchez des vélos, appartements, services…",
+      "search_button": "Rechercher",
+      "trending_label": "Tendances du moment",
+      "trending": {
+        "electricBikes": "Vélos électriques",
+        "studioRentals": "Studios à louer",
+        "homeCleaners": "Services de ménage"
+      }
+    },
+    "stats": {
+      "listings": {
+        "value": "48K+",
+        "label": "Annonces actives"
+      },
+      "response": {
+        "value": "2 h",
+        "label": "Temps de réponse moyen"
+      },
+      "verified": {
+        "value": "12K+",
+        "label": "Vendeurs vérifiés"
+      }
+    },
+    "categories": {
+      "title": "Explorer par catégorie",
+      "subtitle": "Des sections sélectionnées pour trouver plus vite la bonne annonce.",
+      "cta": "Voir les annonces",
+      "items": {
+        "mobility": {
+          "title": "Mobilité",
+          "description": "Voitures, motos, mobilités électriques et équipements."
+        },
+        "home": {
+          "title": "Maison & Décoration",
+          "description": "Mobilier, déco, appareils intelligents et plus encore."
+        },
+        "services": {
+          "title": "Services",
+          "description": "Des professionnels qualifiés pour chaque besoin."
+        },
+        "tech": {
+          "title": "Tech & Gadgets",
+          "description": "Smartphones, ordinateurs, audio et accessoires."
+        }
+      }
+    },
+    "featured": {
+      "title": "Annonces à la une",
+      "subtitle": "Sélectionnées par notre équipe et mises à jour toutes les heures.",
+      "view_all": "Voir toutes les annonces",
+      "items": {
+        "loft": {
+          "title": "Loft lumineux dans le quartier des arts",
+          "price": "1 980 $/mois",
+          "location": "Denver, CO",
+          "tag": "Immobilier",
+          "badge": "Propriétaire vérifié"
+        },
+        "cargoBike": {
+          "title": "Vélo cargo électrique Urban Arrow",
+          "price": "3 400 $",
+          "location": "Portland, OR",
+          "tag": "Mobilité",
+          "badge": "Baisse de prix"
+        },
+        "designKit": {
+          "title": "Pack MacBook Pro + Studio Display",
+          "price": "3 850 $",
+          "location": "Vendeur à distance",
+          "tag": "Tech",
+          "badge": "Vendeur mieux noté"
+        }
+      }
+    },
+    "how_it_works": {
+      "title": "Comment fonctionne NovaList",
+      "subtitle": "De l'idée à la messagerie en quelques étapes.",
+      "steps": {
+        "create": {
+          "title": "Créez votre annonce",
+          "description": "Prenez quelques photos, ajoutez les détails et fixez votre prix en moins de deux minutes."
+        },
+        "connect": {
+          "title": "Échangez en toute sécurité",
+          "description": "Discutez avec des membres vérifiés grâce à la messagerie sécurisée et aux rendez-vous planifiés."
+        },
+        "close": {
+          "title": "Concluez en toute confiance",
+          "description": "Utilisez les paiements intégrés ou retrouvez-vous dans les points de collecte recommandés par la communauté."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Adopté par les communautés locales",
+      "items": {
+        "camila": {
+          "quote": "NovaList nous a aidés à meubler un plateau de tournage en un week-end. Les badges vérifiés nous ont fait gagner des heures de vérifications.",
+          "name": "Camila Rodriguez",
+          "role": "Productrice, Blue Door Films"
+        },
+        "mason": {
+          "quote": "J'ai publié mon vélo à midi et reçu trois acheteurs sérieux avant le dîner. La messagerie est restée rassurante du début à la fin.",
+          "name": "Mason Lee",
+          "role": "Passionné de cyclisme"
+        }
+      }
+    },
+    "safety": {
+      "title": "Échangez futé, restez en sécurité",
+      "tips": {
+        "verified": "Recherchez le badge vert vérifié avant toute rencontre ou paiement.",
+        "payments": "Utilisez l'entiercement NovaList pour les biens de valeur et protégez chaque partie.",
+        "meetups": "Choisissez les points de rencontre publics suggérés dans l'app et partagez votre trajet."
+      }
+    },
+    "cta": {
+      "title": "Prêt à publier votre prochaine trouvaille ?",
+      "subtitle": "Rejoignez des milliers de voisins qui transforment leurs objets inutilisés en nouvelles opportunités.",
+      "primary": "Créer un compte gratuit",
+      "secondary": "Explorer le marché"
+    }
   },
   "Counter": {
     "meta_title": "Compteur",
